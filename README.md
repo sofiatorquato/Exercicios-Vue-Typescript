@@ -1,42 +1,45 @@
-# exercicios
+# 🚀 Primeiros Passos com Vue 3 + TypeScript
 
-This template should help get you started developing with Vue 3 in Vite.
+Este repositório contém os exercícios iniciais desenvolvidos para praticar a sintaxe da **Composition API** e os fundamentos do **TypeScript** no ecossistema Vue.
 
-## Recommended IDE Setup
+## 🛠️ Tecnologias
+* **Vue 3**
+* **TypeScript**
+* **Vite**
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+---
 
-## Recommended Browser Setup
+## 📝 Exercícios Realizados
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+### 1. Contador Controlado 🔢
+**Conceitos:** `ref`, `v-on (@click)`, `v-bind (:disabled)` e Condicionais.
+* **Descrição:** Um contador interativo com travas de segurança.
+* **Regras de Negócio:**
+    * Incrementar e decrementar valores.
+    * Impedir números negativos (botão desabilitado via binding).
+    * Alerta visual ao atingir o limite máximo de 10 unidades.
 
-## Type Support for `.vue` Imports in TS
+### 2. Lista de Tarefas (To-Do) 📝
+**Conceitos:** `v-model`, `v-for` e Interfaces TypeScript.
+* **Descrição:** Gerenciador de tarefas simples com tipagem estruturada.
+* **Regras de Negócio:**
+    * Uso de `interface` para definir o contrato do objeto `Tarefa` (id e texto).
+    * Adição dinâmica de itens e renderização de listas.
+    * Remoção de itens específicos da lista.
+    * Limpeza automática de campos após a ação do usuário.
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+### 3. Conversor de Temperatura 🌡️
+**Conceitos:** `computed properties` e `v-model` bi-direcional.
+* **Descrição:** Utilitário para conversão de escalas térmicas em tempo real.
+* **Regras de Negócio:**
+    * Entrada de dados em Celsius.
+    * Cálculo reativo para Fahrenheit utilizando a fórmula: $F = C \times 1.8 + 32$.
+    * Atualização instantânea da interface sem necessidade de botões de disparo.
 
-## Customize configuration
+---
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## 🚀 Como Executar
 
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
-npm run build
-```
+1. **Instalar dependências:**
+   ```bash
+   npm install
