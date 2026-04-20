@@ -15,10 +15,7 @@ const conversao = computed(() =>  (grau.value * 1.8 + 32).toFixed(1) )
     <span>{{ conversao }}</span>
 
 </form>
+<hr>
     
 
 </template>
-
-<style scoped>
-
-</style>

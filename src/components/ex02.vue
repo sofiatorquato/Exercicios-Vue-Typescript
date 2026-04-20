@@ -31,10 +31,11 @@ function removerTarefa(id:number) {
 
 <template>
     <h2>Exercício 2</h2>
-    <form @submit.prevent>
+    <form @submit.prevent="adicionarTarefa">
         <input v-model="input" type="text" placeholder="Digite aqui..." required>
-        <button @click="adicionarTarefa">Adicionar</button>
+        <button >Adicionar</button>
     </form>
+   
 
   <ul>
         <li v-for="tarefa in lista" :key="tarefa.id">{{tarefa.text }} <button @click="removerTarefa(tarefa.id)">X</button></li>
